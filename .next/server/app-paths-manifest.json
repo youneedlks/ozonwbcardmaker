@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/pricing/page": "app/pricing/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/seo-generator/page": "app/dashboard/seo-generator/page.js",
+  "/dashboard/settings/page": "app/dashboard/settings/page.js",
+  "/dashboard/competitor/page": "app/dashboard/competitor/page.js"
+}
